@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<style>
+    *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+header{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 0;
+  z-index: 10;
+}
+
+.header-flex{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 85%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.logo img{
+  width: 200px;
+  margin-right: 8px;
+}
+
+nav ul{
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a{
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.hero{
+  background: url(img/b1.jpg) no-repeat center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.container{
+  width: 85%;
+  max-width: 1200px;
+  margin: auto;
+  justify-content: center;
+}
+
+.hero-text{
+  color: #fff;
+  max-width: 600px;
+}
+
+.hero-text h5{
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #f1f1f1;
+}
+
+.hero-text h1{
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-text p{
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.btn{
+  background: #ffc107;
+  color: #000;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+  text-align:center;
+}
+
+.services{
+  padding:60px 0;
+}
+
+.services h2{
+  font-size:28px;
+  font-weight:bold;
+  margin-bottom:40px;
+}
+.card-wrapper{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap:25px;
+}
+
+
+
+.card p{
+  font-size:14px;
+  color:#000000;
+  line-height:1.6;
+}
+.car-container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  max-width:1200px;
+  margin:50px auto;
+  background:#fff;
+  gap: 20px;
+}
+
+.car-img img{
+  width:100%;
+}
+    .banner {
+      background-color: #fbbc05; 
+      padding: 60px 20px;
+      text-align: center;
+      display: flex;
+      justify-content: space-around;
+      color: #000000;
+    }
+    .stat h1 {
+      margin: 0;
+      font-size: 48px;
+      font-weight: bold;
+    }
+
+    .stat p {
+      margin-top: 10px;
+      font-size: 16px;
+    }
+    .support-banner {
+      background: url(img/b4.jpg) center/cover no-repeat;
+      position: relative;
+      height: 300px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .support-content {
+      position: relative;
+      z-index: 2;
+      max-width: 400px;
+      padding: 20px;
+    }
+
+    .support-content h1 {
+      font-size: 40px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .support-content p {
+      font-size: 16px;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+.blog-section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .blog-section h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    .blog-section p {
+      color: #000000;
+      max-width: 700px;
+      margin: 0 auto 50px;
+      font-size: 16px;
+    }
+
+    .blog-cards {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .card {
+      background-color: #fff;
+      width: 250px;
+      text-align: left;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-date {
+      background-color: #000;
+      color: #ffffff;
+      display: inline-block;
+      padding: 5px 15px;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .card-description {
+      color: #ffffff;
+      font-size: 14px;
+    }
+    .footer {
+  background: #142158;
+  padding: 50px 0;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.footer .container {
+  width: 90%;
+  margin: auto;
+}
+
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-col {
+  width: 20%;
+  min-width: 200px;
+  margin-bottom: 20px;
+}
+
+.footer-col h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color: #bbb;
+  display: block;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #fff;
+}
+
+.footer-col p {
+  color: #bbb;
+  margin-bottom: 15px;
+}
+
+/* Social Icons */
+.social-links a {
+  display: inline-block;
+  color: #fff;
+  font-size: 18px;
+  margin-right: 15px;
+  transition: 0.3s;
+}
+.newsletter-form {
+  display: flex;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.newsletter-form input {
+  padding: 10px;
+  border: none;
+  outline: none;
+  flex: 1;
+}
+
+.newsletter-form button {
+  background: #ffb400;
+  border: none;
+  padding: 0 20px;
+  cursor: pointer;
+  color: #fff;
+  font-size: 16px;
+}
+</style>
+  <header>
+    <div class="container header-flex">
+      <div class="logo">
+        <img src="img/logo.png.webp" alt="">
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#">HOME</a></li>
+          <li><a href="#">ABOUT</a></li>
+          <li><a href="#">CARS</a></li>
+          <li><a href="#">SERVICE</a></li>
+          <li><a href="#">TEAM</a></li>
+          <li><a href="#">BLOG</a></li>
+          <li><a href="#">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="overlay">
+      <div class="container">
+        <div class="hero-text">
+          <h5>THE ROYAL ESSENCE OF JOURNEY</h5>
+          <h1>RELAXED JOURNEY EVER</h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          <a href="#" class="btn">RENT CAR NOW</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="services">
+  <div class="container">
+    <h2>Our Services</h2>
+    <div class="card-wrapper">
+      <div class="card">
+        <h3>Expert Technicians</h3>
+        <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+      </div>
+
+      <div class="card">
+        <h3>Professional Service</h3>
+        <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+      </div>
+
+      <div class="card">
+        <h3>Great Support</h3>
+        <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+      </div>
+      <div class="card">
+        <h3>Technical Skills</h3>
+        <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+      </div>
+
+      <div class="card">
+        <h3>Highly Recommended</h3>
+        <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+      </div>
+
+      <div class="card">
+        <h3>Positive Reviews</h3>
+        <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+      </div>
+    </div>
+  </div>
+</section>
+ <section class="car-container">
+
+    <div class="car-img">
+      <img src="img/download.webp" alt="Car">
+    </div>
+
+    <div class="car-text">
+      <h1>Globally Connected<br>by Large Network</h1>
+      <h3>We are here to listen from you deliver excellence</h3>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod 
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim.
+      </p>
+      <a href="#" class="btn">GET DETAILS</a>
+    </div>
+  </section>
+   <div class="banner">
+    <div class="stat">
+      <h1>2536</h1>
+      <p>Projects Completed</p>
+    </div>
+    <div class="stat">
+      <h1>6784</h1>
+      <p>Really Happy Clients</p>
+    </div>
+    <div class="stat">
+      <h1>1059</h1>
+      <p>Total Tasks Completed</p>
+    </div>
+    <div class="stat">
+      <h1>2239</h1>
+      <p>Cups of Coffee Taken</p>
+    </div>
+    <div class="stat">
+      <h1>435</h1>
+      <p>In House Professionals</p>
+    </div>
+  </div>
+  <section class="services">
+  <div class="container">
+    <h2>Some Features that Made us Unique</h2>
+    <div class="card-wrapper">
+      <div class="card">
+        <h3>Expert Technicians</h3>
+        <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+      </div>
+
+      <div class="card">
+        <h3>Professional Service</h3>
+        <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+      </div>
+
+      <div class="card">
+        <h3>Great Support</h3>
+        <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+      </div>
+      <div class="card">
+        <h3>Technical Skills</h3>
+        <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+      </div>
+
+      <div class="card">
+        <h3>Highly Recommended</h3>
+        <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+      </div>
+
+      <div class="card">
+        <h3>Positive Reviews</h3>
+        <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+      </div>
+    </div>
+  </div>
+</section>
+  <section class="support-banner">
+    <div class="support-content">
+      <h1>Experience Great Support</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+    </div>
+  </section>
+  <section class="blog-section">
+    <h2>Latest From Our Blog</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+    <div class="blog-cards">
+      <div class="card">
+        <img src="img/b5" alt="Car 1">
+        <div class="card-content">
+          <div class="card-date">10 Jan 2018</div>
+          <div class="card-title">Addiction When Gambling Becomes A Problem</div>
+          <div class="card-description">inappropriate behavior ipsum dolor sit amet consectetur...</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="img/b4.jpg" alt="Car 2">
+        <div class="card-content">
+          <div class="card-date">10 Jan 2018</div>
+          <div class="card-title">Addiction When Gambling Becomes A Problem</div>
+          <div class="card-description">inappropriate behavior ipsum dolor sit amet consectetur...</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="img/b8" alt="Car 3">
+        <div class="card-content">
+          <div class="card-date">10 Jan 2018</div>
+          <div class="card-title">Addiction When Gambling Becomes A Problem</div>
+          <div class="card-description">inappropriate behavior ipsum dolor sit amet consectetur...</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="img/b1.jpg" alt="Car 4">
+        <div class="card-content">
+          <div class="card-date">10 Jan 2018</div>
+          <div class="card-title">Addiction When Gambling Becomes A Problem</div>
+          <div class="card-description">inappropriate behavior ipsum dolor sit amet consectetur...</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Jobs</a></li>
+          <li><a href="#">Brand Assets</a></li>
+          <li><a href="#">Investor Relations</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    
+      <div class="footer-col">
+        <h4>Features</h4>
+        <ul>
+          <li><a href="#">Jobs</a></li>
+          <li><a href="#">Brand Assets</a></li>
+          <li><a href="#">Investor Relations</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Jobs</a></li>
+          <li><a href="#">Brand Assets</a></li>
+          <li><a href="#">Investor Relations</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      
+    </div>
+  </div>
+</footer>
+</body>
+</html>
